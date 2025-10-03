@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Royal Beauty Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Royal Beauty Salon</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#gallery" class="nav-link">Gallery</a>
+                <a href="booking.html" class="nav-link active">Book Now</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-header">
+                <h1>Book Your Appointment</h1>
+                <p>Schedule your visit and let us transform your hair into a work of art</p>
+            </div>
+
+            <div class="booking-container">
+                <div class="booking-form-container">
+                    <form id="booking-form" class="booking-form" action="process_booking.php" method="POST">
+                        <!-- Service Selection -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-cut"></i> Select Service</h3>
+                            
+<div class="service-options">
+    <label class="service-option">
+        <input type="radio" name="service" value="locks_installation" data-price="4000" required>
+        <div class="service-card-booking">
+            <h4>Locks installation</h4>
+            <span class="price">Ksh 4,000</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="knotless_braids" data-price="700" required>
+        <div class="service-card-booking">
+            <h4>Knotless braids</h4>
+            <span class="price">Ksh 700</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="normal_braids" data-price="600" required>
+        <div class="service-card-booking">
+            <h4>Normal braids</h4>
+            <span class="price">Ksh 600</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="cornrows" data-price="400" required>
+        <div class="service-card-booking">
+            <h4>Cornrows</h4>
+            <span class="price">Ksh 400</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="half_cornrows" data-price="650" required>
+        <div class="service-card-booking">
+            <h4>Half cornrows / Fulani braids</h4>
+            <span class="price">Ksh 650</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="sister_locks" data-price="2500" required>
+        <div class="service-card-booking">
+            <h4>Sister locks</h4>
+            <span class="price">Ksh 2,500</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="natural_twist" data-price="700" required>
+        <div class="service-card-booking">
+            <h4>Natural twist</h4>
+            <span class="price">Ksh 700</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="passion_twist" data-price="700" required>
+        <div class="service-card-booking">
+            <h4>Passion twist</h4>
+            <span class="price">Ksh 700</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="twist_out" data-price="350" required>
+        <div class="service-card-booking">
+            <h4>Twist out</h4>
+            <span class="price">Ksh 350</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="micro_twist" data-price="1000" required>
+        <div class="service-card-booking">
+            <h4>Micro twist</h4>
+            <span class="price">Ksh 1,000</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="ear_piercing" data-price="250" required>
+        <div class="service-card-booking">
+            <h4>Ear piercing</h4>
+            <span class="price">Ksh 250</span>
+        </div>
+    </label>
+
+    <label class="service-option">
+        <input type="radio" name="service" value="stitches" data-price="500" required>
+        <div class="service-card-booking">
+            <h4>Stitches</h4>
+            <span class="price">Ksh 500</span>
+        </div>
+    </label>
+</div>
+
+                                
+                            
+                            </div>
+                        </div>
+
+                        <!-- Date and Time Selection -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-calendar-alt"></i> Select Date & Time</h3>
+                            <div class="datetime-container">
+                                <div class="date-selection">
+                                    <label for="appointment-date">Preferred Date:</label>
+                                    <input type="date" id="appointment-date" name="appointment_date" required>
+                                </div>
+                                <div class="time-selection">
+                                    <label for="appointment-time">Preferred Time:</label>
+                                    <select id="appointment-time" name="appointment_time" required>
+                                        <option value="">Select Time</option>
+                                        <option value="09:00">9:00 AM</option>
+                                        <option value="09:30">9:30 AM</option>
+                                        <option value="10:00">10:00 AM</option>
+                                        <option value="10:30">10:30 AM</option>
+                                        <option value="11:00">11:00 AM</option>
+                                        <option value="11:30">11:30 AM</option>
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="12:30">12:30 PM</option>
+                                        <option value="13:00">1:00 PM</option>
+                                        <option value="13:30">1:30 PM</option>
+                                        <option value="14:00">2:00 PM</option>
+                                        <option value="14:30">2:30 PM</option>
+                                        <option value="15:00">3:00 PM</option>
+                                        <option value="15:30">3:30 PM</option>
+                                        <option value="16:00">4:00 PM</option>
+                                        <option value="16:30">4:30 PM</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="17:30">5:30 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-user"></i> Your Information</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" name="first_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" name="last_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="special-requests">Special Requests or Notes</label>
+                                <textarea id="special-requests" name="special_requests" rows="3" placeholder="Any specific requests or concerns we should know about?"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Booking Summary -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-receipt"></i> Booking Summary</h3>
+                            <div class="booking-summary">
+                                <div class="summary-item">
+                                    <span>Service:</span>
+                                    <span id="selected-service">Please select a service</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Date:</span>
+                                    <span id="selected-date">Please select a date</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Time:</span>
+                                    <span id="selected-time">Please select a time</span>
+                                </div>
+                                <div class="summary-item total">
+                                    <span>Total:</span>
+                                    <span id="total-price">KSh 0</span>
+                                </div>
+                                <div class="deposit-info">
+                                    <p><i class="fas fa-info-circle"></i> A 50% deposit is required to secure your appointment (Ksh).</p>
+                                    <div class="deposit-amount">
+                                        <span>Deposit Required:</span>
+                                        <span id="deposit-amount">KSh 0</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-calendar-check"></i>
+                                Confirm Booking
+                            </button>
+                            <p class="form-note">* Required fields</p>
+                        </div>
+                    <p><strong>Note:</strong> A 50% deposit is required in Ksh.</p>
+</form>
+                </div>
+
+                <!-- Booking Info Sidebar -->
+                <div class="booking-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-clock"></i> Booking Information</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Free consultation included</li>
+                            <li><i class="fas fa-check"></i> 50% deposit required to book</li>
+                            <li><i class="fas fa-check"></i> 24-hour cancellation policy</li>
+                            <li><i class="fas fa-check"></i> Secure payment processing</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone"></i> Need Help?</h3>
+                        <p>Call us directly to book your appointment or if you have any questions.</p>
+                        <a href="tel:555-123-4567" class="phone-link">
+                            <i class="fas fa-phone"></i> 0700316134
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                        <p>123 Beauty Boulevard<br>Elegance City, EC 12345</p>
+                        <p><strong>Hours:</strong><br>
+                        Mon-Fri: 9AM-7PM<br>
+                        Sat: 9AM-6PM<br>
+                        Sun: 10AM-5PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Royal Beauty Salon</h3>
+                    <p>Where every hair is treated like royalty.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> 0700316134</p>
+                    <p><i class="fas fa-envelope"></i> eochieng717@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Royal Beauty Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
